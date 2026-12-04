@@ -49,7 +49,7 @@
   },
   "FotieMConstant/FotieMConstant": {
     "additions": 748,
-    "branch_commits": 56,
+    "branch_commits": 57,
     "commits": 28,
     "deletions": 110
   },
@@ -951,6 +951,18 @@
     "additions": 451,
     "branch_commits": 7,
     "commits": 2,
+    "deletions": 0
+  },
+  "turaco-research/turaco-nano": {
+    "additions": 7847,
+    "branch_commits": 5,
+    "commits": 5,
+    "deletions": 133
+  },
+  "turaco-research/turaco-nllb": {
+    "additions": 4203,
+    "branch_commits": 1,
+    "commits": 1,
     "deletions": 0
   }
 }
