@@ -49,7 +49,7 @@
   },
   "FotieMConstant/FotieMConstant": {
     "additions": 749,
-    "branch_commits": 62,
+    "branch_commits": 63,
     "commits": 29,
     "deletions": 111
   },
@@ -959,11 +959,17 @@
     "commits": 1,
     "deletions": 0
   },
+  "turaco-research/turaco-fako-tts-wes": {
+    "additions": 20790,
+    "branch_commits": 8,
+    "commits": 8,
+    "deletions": 257
+  },
   "turaco-research/turaco-nano": {
-    "additions": 7847,
-    "branch_commits": 5,
-    "commits": 5,
-    "deletions": 133
+    "additions": 7940,
+    "branch_commits": 7,
+    "commits": 7,
+    "deletions": 189
   },
   "turaco-research/turaco-nllb": {
     "additions": 4203,
@@ -972,9 +978,9 @@
     "deletions": 0
   },
   "turaco-research/website": {
-    "additions": 9529,
-    "branch_commits": 3,
-    "commits": 3,
-    "deletions": 3
+    "additions": 9617,
+    "branch_commits": 5,
+    "commits": 5,
+    "deletions": 47
   }
 }
